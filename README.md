@@ -1,5 +1,5 @@
 <h1 align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0080,50:7928CA,100:0070F3&height=220&section=header&text=Hi%20There,%20I'm%20Pavani%20D%20👋&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI/ML%20Engineer%20%7C%20Computer%20Vision%20%7C%20LLMs%20%26%20RAG%20%7C%20Full-Stack&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0080,50:7928CA,100:0070F3&height=220&section=header&text=Hi%20There,%20I%27m%20Pavani%20D%20%F0%9F%91%8B&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI/ML%20Engineer%20%7C%20Computer%20Vision%20%7C%20LLMs%20and%20RAG%20%7C%20Full-Stack&descAlignY=58&descSize=18" width="100%"/>
 </h1>
 
 <p align="center">
@@ -71,13 +71,6 @@ I build AI systems that leave the notebook and become products people actually u
 <img src="https://img.shields.io/badge/AWS_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white"/>
 <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-</p>
-
-## 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Pavani-D25&show_icons=true&theme=radical&hide_border=true&count_private=true&bg_color=0d1117" width="48%"/>
-<img src="https://github-readme-streak-stats.demolab.com/?user=Pavani-D25&theme=radical&hide_border=true&background=0d1117" width="48%"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0070F3,50:7928CA,100:FF0080&height=120&section=footer" width="100%"/>

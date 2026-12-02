@@ -21,11 +21,7 @@ I build AI systems that leave the notebook and become products people actually u
 - 🧠 Focus: **computer vision**, **3D generative AI**, **LLMs & RAG**, and shipping them end-to-end
 - 🤝 Open to **AI/ML & Software Engineering** internships and roles — [dpavani1125@gmail.com](mailto:dpavani1125@gmail.com)
 
-## 🔭 Currently
 
-- 🔍 Researching how to **detect AI-generated / fake form submissions** by comparing AI vs. human survey responses
-- 🌏 Scaling RegTrack to multi-country regulation coverage
-- 🤖 Going deeper into **LLMs** and **local model deployment**
 
 ## 🛠️ Tech Stack
 
